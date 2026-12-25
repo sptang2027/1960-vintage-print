@@ -1,0 +1,4 @@
+interface:
+  display_name: "1960 Prints · 美式复古画报"
+  short_description: "将任意真实照片重绘为 1960s–70s 美式复古典藏画报，内置 8 套画报原型与墨线半调网点工艺"
+  default_prompt: "用 $1960-vintage-print 把我上传的照片做成一张 60–70 年代美式复古典藏画报。"
