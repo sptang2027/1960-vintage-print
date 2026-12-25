@@ -14,45 +14,48 @@
 
 ## 🖼️ 原图 vs. 成片对照
 
-同一张戈壁公路实拍照片，可按画面势能自由生成风格迥异的 1960s–70s 美式印刷画报：
-
-<div align="center">
+同一张戈壁公路实拍照片，可按画面势能自由创作风格迥异的 1960s–70s 美式印刷画报：
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="assets/examples/01-desert-suv-original.jpg" width="440" alt="原照片：戈壁公路双人实拍" /><br />
+    <td align="center" valign="middle" width="50%">
+      <img src="assets/examples/01-desert-suv-original.jpg" width="100%" alt="原照片：戈壁公路双人实拍" />
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <img src="assets/examples/01-desert-suv-westbound-A1.jpg" width="100%" alt="1960 Prints 成片：A1 单行本角标封面 WESTBOUND" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
       <sub><strong>原照片</strong> · 实拍公路合影</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/examples/01-desert-suv-westbound-A1.jpg" width="440" alt="1960 Prints 成片：A1 单行本角标封面 WESTBOUND" /><br />
-      <sub><strong>成片 · A1 单行本角标封面</strong>（<code>WESTBOUND</code> · 重墨影块 + 太阳罗盘角标盒）</sub>
+    <td align="center" valign="top" width="50%">
+      <sub><strong>成片 · A1 单行本角标封面</strong>（<code>WESTBOUND</code>）</sub>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td align="center" width="690">
-      <img src="assets/examples/01-desert-suv-horizon-A3.jpg" width="580" alt="1960 Prints 成片：A3 1960s 宽银幕大堂卡 DESERT HORIZON" /><br />
-      <sub><strong>同图多版式 · A3 1960s 宽银幕大堂卡</strong>（<code>DESERT HORIZON</code> · 画廊双框 + 底部三段式信息栏 + 宽银幕梯形角标）</sub>
+    <td align="center" valign="middle" colspan="2">
+      <img src="assets/examples/01-desert-suv-horizon-A3.jpg" width="100%" alt="1960 Prints 成片：A3 1960s 宽银幕大堂卡 DESERT HORIZON" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <sub><strong>同图多版式 · A3 1960s 宽银幕大堂卡</strong>（<code>DESERT HORIZON</code>）</sub>
     </td>
   </tr>
 </table>
 
-</div>
-
-> 更多横竖画幅与不同题材（城市街拍、夜景雨天、人物破框特辑、21:9 24-Sheet 宽幅、9:16 Insert 竖长条）的实拍对照案例持续更新中。
+> 以上示例只呈现 1960s–70s 印刷笔触与部分模块组合，**绝非只有这几种固定套框**——8 套原型拆出的边框、刊头、角标、分镜、徽章与比例都可以按你的照片自由排列组合、随图现创。后续会陆续补齐更多题材与跨原型混搭的整齐对照案例。
 
 ## ✨ 核心特色
 
 - **看图定比例，遵循 60–70 年代真实印刷制式**：不必机械复制原图长宽比，也不为了求异强行乱换比例；根据每张图的构图势能，顺势匹配当时真实的影院与出版制式——**`21:9` 美式 24-Sheet 广告牌、`9:16` 美式 Insert 竖长条插页卡、`2:3` 美式 One-Sheet 单页电影海报、`4:3 / 3:2` 影院大堂卡与英国 Quad、`3:4` 经典画报、`1:1` 黑胶唱片封套**。
-- **8 套典藏画报版式原型 + 零依赖随机配方**：内置 `A1`–`A8` 涵盖 3 套经典平衡版式与 5 套大胆非对称版式（斜轴劈分、70:30 瑞士侧栏分镜、主体破框压字、左侧通栏竖排大字、索尔·巴斯极简几何、暗夜青铜高反差），自带零依赖 Python 采样脚本。
+- **8 套经典起手式 × 六大模块自由排列组合**：内置 `A1`–`A8` 涵盖 3 套经典平衡起手式与 5 套大胆非对称起手式，拆出「画幅骨架、装帧边框、刊头排布、印刷小件、墨线光影、原图自由色彩」六大模块——不同原型的元素可跨套混搭（如深靛蓝厚边 + 主体破框 + 局部特写分镜），并随照片主题现创专属小徽章，真正做到千图千面。
 - **硬朗胶印工艺，真人神似零 AI 脸**：蘸水笔纯黑墨线 + 25%–45% 果断实黑阴影块 + 平行排线 + 复古 CMYK 半调网点 + 干净新闻纸纤维；人物严格保持真实成人头身比例与骨相神似，拒绝日漫二次元、Q 版大头畸变与脏污泥感做旧。
 - **真实日期化作出刊刊期**：读取原照片真实拍摄日期或由你指定，优雅排成 `OCT · 2024`、`RELEASED 2024.10.12`、`VOL.25` 等出版刊期，绝不篡改成 `1960`；现场汉字/招牌逐字保真、不乱塞原图没有的科幻杂物。
 - **模型无关，零 API Key 依赖**：默认直连当前 Agent 环境的原生生图能力（Antigravity、Codex、Claude Code、Cursor 等），也支持通过本地可选配置 `1960-vintage-print.local.md` 接入自定义生图工具。
 
-## 📐 8 套内置画报版式原型（`A1`–`A8`）
+## 📐 8 套经典版式起手式（`A1`–`A8`，各元素支持跨套自由混搭）
 
 | 编号 | 版式名称 | 构图气质与特色 | 典型适用题材 |
 | --- | --- | --- | --- |

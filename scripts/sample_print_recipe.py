@@ -195,6 +195,15 @@ RETRO_MICRO_ORNAMENTS = [
     "出版小印章采用干净奶油珐琅圆章或简洁矩形双细线框（HALFTONE PRESS / VINTAGE PRINT）",
 ]
 
+MODULAR_REMIX_TWISTS = [
+    "跨原型混搭灵感：可借用双细黑线内框（A7）收束边缘，同时保留当前主骨架的偏心留白与大刊头",
+    "跨原型混搭灵感：可在留白角切入 1 个细黑框局部特写小分镜（A4 语法），放大呼应原照片最动人的手势、眼神或标志细节",
+    "跨原型混搭灵感：可把主标题一侧微微破框压过人物或建筑最高点 10%–14%（A5 语法），拉出立体层次",
+    "跨原型混搭灵感：可加一条利落斜切单阶漆撞色标语带或真实日期丝带（A2/A6 语法），打破画面平直感",
+    "跨原型混搭灵感：可把外白边换成哑光深午夜靛蓝或暖炭黑厚边配反白刊头（A8 语法），适合高反差或暗调画面",
+    "跨原型混搭灵感：可把出刊日期做成奶油珐琅圆徽或弧框电视盾牌章（A3/A7 语法），替代普通纯文字排期",
+]
+
 RECOMPOSITION_MOVES = {
     "A1": [
         ("3:4", "经典报摊竖版画报：拉近中近景突出人物与主地标体量，顶部留出 28%–34% 开阔天空，主标题左对齐微偏置并与左上角标盒紧密咬合"),
@@ -329,6 +338,7 @@ def main() -> int:
     type_id = rng.choice(archetype["preferred_types"])
     emblem = rng.choice(EMBLEMS_BY_SCENE[scene_key])
     ornament = rng.choice(RETRO_MICRO_ORNAMENTS)
+    remix_twist = rng.choice(MODULAR_REMIX_TWISTS)
     issue_date = format_issue_date(args.date, archetype["date_style"])
 
     move_pool = RECOMPOSITION_MOVES[archetype["id"]]
@@ -356,8 +366,11 @@ def main() -> int:
         "scene_key": scene_key,
         "corner_emblem": emblem,
         "retro_micro_ornament": ornament,
+        "modular_remix_suggestion": remix_twist,
         "issue_date": issue_date,
+        "creative_freedom_note": "8 套原型只是经典起手式，绝非只有 8 种固定成品；画幅骨架、装帧边框、刊头排布、印刷图形小件、墨线光影与色彩六大模块支持跨原型自由排列组合。请读懂用户照片本身的故事与构图势能，按需混搭（总视觉主角配件控制在 2–3 件不堆砌）并现创贴合照片主题的小徽标，严禁照抄示例成品。",
         "hard_rules": [
+            "8 套原型与仓库示例仅为风格起点，严禁照抄示例成品的框线、角标或配色；每次须按当前照片内容灵活再创作",
             "以当前照片自身构图势能为最高依据：可大胆跨比例重塑（21:9 / 2:3 / 3:4 / 4:3 / 3:2 / 9:16 / 1:1）与偏心重构图，但不为求异而机械强套不合适的比例",
             "严格保真原照片人数、真实成人头身比例、五官神似度、动作穿搭与现场可辨文字；绝不凭空添加原图没有的科幻建筑或道具",
             "必须呈现粗细顿挫蘸水笔纯黑墨线、25%–45% 果断实黑阴影块、平行排线与清晰可见的复古 CMYK 半调网点，彻底概括碎石等照片噪点",
