@@ -59,19 +59,19 @@ git clone https://github.com/sptang2027/1960-vintage-print.git \
 
 ## 效果案例
 
-以下展示图仅用于本仓库效果对照，不参与生成参考，也不会限制实际生成样式。更多不同题材与横竖构图案例持续更新中。
-
-### 戈壁公路 Westbound
+以下展示图仅用于本仓库效果对照，原照片均已去除元数据，不参与生成参考，也不会限制实际生成样式。
 
 | 原照片 | 生成画报 |
 | :---: | :---: |
-| <img src="assets/examples/01-desert-suv-original.jpg" width="400" alt="戈壁公路原照片"> | <img src="assets/examples/01-desert-suv-westbound-A1.jpg" width="400" alt="1960 Prints 生成画报 WESTBOUND"> |
-
-### 戈壁公路 · 宽银幕版 Desert Horizon
-
-| 原照片 | 生成画报 |
-| :---: | :---: |
-| <img src="assets/examples/01-desert-suv-original.jpg" width="400" alt="戈壁公路原照片"> | <img src="assets/examples/01-desert-suv-horizon-A3.jpg" width="400" alt="1960 Prints 生成画报 DESERT HORIZON"> |
+| <img src="assets/examples/01-danxia-source.jpg" width="260" alt="Source photo 01"> | <img src="assets/examples/01-danxia-print.jpg" width="440" alt="1960 Prints output 01"> |
+| <img src="assets/examples/02-sunlit-drift-source.jpg" width="260" alt="Source photo 02"> | <img src="assets/examples/02-sunlit-drift-print.jpg" width="500" alt="1960 Prints output 02"> |
+| <img src="assets/examples/03-iron-and-chrome-source.jpg" width="240" alt="Source photo 03"> | <img src="assets/examples/03-iron-and-chrome-print.jpg" width="320" alt="1960 Prints output 03"> |
+| <img src="assets/examples/04-westbound-source.jpg" width="260" alt="Source photo 04"> | <img src="assets/examples/04-westbound-print.jpg" width="480" alt="1960 Prints output 04"> |
+| <img src="assets/examples/05-red-frontier-source.jpg" width="260" alt="Source photo 05"> | <img src="assets/examples/05-red-frontier-print.jpg" width="500" alt="1960 Prints output 05"> |
+| <img src="assets/examples/06-sub-zero-source.jpg" width="260" alt="Source photo 06"> | <img src="assets/examples/06-sub-zero-print.jpg" width="460" alt="1960 Prints output 06"> |
+| <img src="assets/examples/07-rush-hour-source.jpg" width="240" alt="Source photo 07"> | <img src="assets/examples/07-rush-hour-print.jpg" width="360" alt="1960 Prints output 07"> |
+| <img src="assets/examples/08-outpost-zero-source.jpg" width="260" alt="Source photo 08"> | <img src="assets/examples/08-outpost-zero-print.jpg" width="480" alt="1960 Prints output 08"> |
+| <img src="assets/examples/09-highland-passage-source.jpg" width="240" alt="Source photo 09"> | <img src="assets/examples/09-highland-passage-print.jpg" width="350" alt="1960 Prints output 09"> |
 
 ## 目录
 
